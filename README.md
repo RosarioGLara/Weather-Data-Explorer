@@ -24,7 +24,6 @@ The goal of this project was to explore weather data, understand temperature dis
 - NumPy
 - Pandas
 - Matplotlib
-- Jupyter Notebook
 
 ## Key Activities
 
